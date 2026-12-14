@@ -4,6 +4,7 @@
 
 ## Pages
 - [Home](https://cabareterestaurants.com/): restaurant picks, food bucket list, Dominican recipes and FAQ
+- [Where to eat on Cabarete Beach](https://cabareterestaurants.com/where-to-eat-cabarete-beach/): breakfast, beach lunch, sunset, dinner and late-night picks along Cabarete Bay, including featured Gordito's Fresh Mex
 - [Sitemap](https://cabareterestaurants.com/sitemap.html)
 
 ## Editorial notes
