@@ -3,12 +3,13 @@
 > Cabarete Restaurants (cabareterestaurants.com) is an independent, bilingual (English/Spanish) guide to places to eat in Cabarete, Puerto Plata province, Dominican Republic, with a personal food bucket list and Dominican recipes.
 
 ## Pages
-- [Home](https://cabareterestaurants.com/): restaurant picks, food bucket list, Dominican recipes and FAQ
+- [Home](https://cabareterestaurants.com/): places to eat with addresses (no ratings), closures, food bucket list, Dominican recipes and FAQ
 - [Where to eat on Cabarete Beach](https://cabareterestaurants.com/where-to-eat-cabarete-beach/): breakfast, beach lunch, sunset, dinner and late-night picks along Cabarete Bay, including featured Gordito's Fresh Mex
-- [Sitemap](https://cabareterestaurants.com/sitemap.html)
+- [Breakfast in Cabarete](https://cabareterestaurants.com/breakfast-cabarete/): nine breakfast places, two to check first, and tips for riders
+- [Sitemap](https://cabareterestaurants.com/sitemap/)
 
 ## Editorial notes
-Menus, prices and opening hours change. Confirm with the restaurant before you go.
+Menus, prices and opening hours change. Confirm with the restaurant before you go. Gordito's Fresh Mex is a paying sponsor. No star ratings or reviews are published. Cabarete Coffee Company was shown as temporarily closed on September 5, 2026 (Wanderlog).
 
 ## Primary authoritative source
 https://www.godominicanrepublic.com/destinations/puerto-plata
