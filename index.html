@@ -213,7 +213,7 @@ h2{font-family:'Lora',serif;font-size:clamp(1.9rem,3.5vw,2.8rem);font-weight:600
 .bucket-item:hover{background:rgba(0,180,216,.1);border-color:var(--teal-bright)}
 .bucket-item-name{font-size:14px;color:rgba(255,255,255,.85);font-weight:600}
 .bucket-item-type{font-size:11px;color:rgba(255,255,255,.4);font-family:'Syne',sans-serif}
-.bucket-add-btn{background:var(--teal-bright);color:#fff;border:none;width:28px;height:28px;border-radius:50%;font-size:16px;cursor:pointer;transition:all .2s;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-weight:700}
+.bucket-add-btn{background:#007d97;color:#fff;border:none;width:28px;height:28px;border-radius:50%;font-size:16px;cursor:pointer;transition:all .2s;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-weight:700}
 .bucket-add-btn:hover{background:var(--teal);transform:scale(1.1)}
 .bucket-add-btn.added{background:var(--lime);cursor:default}
 .bucket-list-panel{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:var(--r);padding:24px}
@@ -226,7 +226,7 @@ h2{font-family:'Lora',serif;font-size:clamp(1.9rem,3.5vw,2.8rem);font-weight:600
 .bucket-remove:hover{color:var(--coral)}
 .bucket-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
 .bucket-btn{padding:10px 18px;border-radius:8px;font-size:13px;font-weight:700;cursor:pointer;transition:all .2s;font-family:'Syne',sans-serif;border:none;display:inline-flex;align-items:center;gap:6px}
-.bucket-btn-print{background:var(--teal-bright);color:#fff}
+.bucket-btn-print{background:#007d97;color:#fff}
 .bucket-btn-print:hover{background:var(--teal)}
 .bucket-btn-email{background:var(--mango);color:var(--dark)}
 .bucket-btn-email:hover{background:var(--mango-deep)}
@@ -394,7 +394,7 @@ background-size:100% 100%}
 .open-slot p{font-size:.88rem;color:var(--text-soft);line-height:1.55;margin-bottom:18px}
 .slot-cta{display:inline-block;background:var(--teal-mid);color:#fff;padding:9px 22px;border-radius:8px;text-decoration:none;font-size:13px;font-weight:700;transition:all .2s;font-family:'Syne',sans-serif}
 .slot-cta:hover{background:var(--teal)}
-.slot-cta.outline{background:transparent;border:2px solid var(--teal-mid);color:var(--teal-mid)}
+.slot-cta.outline{background:transparent;border:2px solid var(--teal-mid);color:#077486}
 .slot-cta.outline:hover{background:var(--teal-mid);color:#fff}
 
 /* ─── INQUIRY FORM ─── */
@@ -427,7 +427,7 @@ background-size:100% 100%}
 /* ─── FOOTER — FIXED (FIX #3: logo removed, clean text only) ─── */
 footer{background:var(--dark-footer);padding:60px 24px 24px;color:rgba(255,255,255,.6)}
 .footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px;max-width:1100px;margin:0 auto 40px}
-.footer-brand p{font-size:.87rem;line-height:1.7;color:rgba(255,255,255,.45);margin-bottom:14px}
+.footer-brand p{font-size:.87rem;line-height:1.7;color:rgba(255,255,255,.55);margin-bottom:14px}
 .footer-brand-name{font-family:'Lora',serif;font-size:1.5rem;font-weight:600;color:#fff;margin-bottom:12px;letter-spacing:-.01em}
 .footer-brand-name em{font-style:italic;color:var(--teal-bright)}
 .footer-brand-email-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:4px}
@@ -438,13 +438,13 @@ footer{background:var(--dark-footer);padding:60px 24px 24px;color:rgba(255,255,2
 .footer-col ul{list-style:none;display:flex;flex-direction:column;gap:9px}
 .footer-col ul li a{color:rgba(255,255,255,.5);text-decoration:none;font-size:13px;transition:color .2s}
 .footer-col ul li a:hover{color:var(--teal-bright)}
-.footer-bottom{border-top:1px solid rgba(255,255,255,.07);padding-top:24px;text-align:center;font-size:12px;max-width:1100px;margin:0 auto;display:flex;flex-direction:column;gap:8px;color:rgba(255,255,255,.4)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.07);padding-top:24px;text-align:center;font-size:12px;max-width:1100px;margin:0 auto;display:flex;flex-direction:column;gap:8px;color:rgba(255,255,255,.55)}
 .footer-bottom a{color:var(--teal-bright);text-decoration:none}
-.powered-by{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:rgba(255,255,255,.3);justify-content:center}
+.powered-by{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:rgba(255,255,255,.55);justify-content:center}
 .powered-by a{color:rgba(212,168,80,.7);font-weight:600;text-decoration:none}
 .powered-by a:hover{color:var(--mango)}
 .footer-sitemap-links{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;font-size:12px;margin-top:8px}
-.footer-sitemap-links a{color:rgba(255,255,255,.35);text-decoration:none;transition:color .2s}
+.footer-sitemap-links a{color:rgba(255,255,255,.6);text-decoration:none;transition:color .2s}
 .footer-sitemap-links a:hover{color:var(--teal-bright)}
 @media(max-width:768px){.footer-grid{grid-template-columns:1fr;gap:28px}}
 
@@ -513,7 +513,7 @@ html,body{max-width:100%;overflow-x:hidden}
 .lang-bar{color:#fff}.lang-toggle button{color:#fff}.lang-toggle button.active{background:#fff;color:#005f73}
 .vplay{position:absolute;right:18px;bottom:18px;z-index:4;background:rgba(5,15,30,.82);color:#fff;border:1px solid rgba(255,255,255,.6);border-radius:8px;padding:10px 14px;font:700 14px 'Nunito',sans-serif;cursor:pointer}
 .sponsor-tag{display:inline-block;background:#fff4cc;border:1px solid #c89a00;color:#4a3800;font-weight:800;font-size:13px;border-radius:6px;padding:4px 10px;margin-bottom:8px}
-.section-tag{color:#007a94}
+.section-tag{color:#006880}
 .rest-card-body .addr{font-size:.86rem;margin-bottom:10px}
 .nbox{background:#fff6dd;border:1px solid #e6c35c;border-radius:12px;padding:22px 24px;margin-top:30px;line-height:1.7;color:#2b2a1a}
 .nbox.plainb{background:#f3fbfd;border-color:#bfe3ec}
@@ -547,6 +547,10 @@ header:has(.brand-logo){height:auto!important;min-height:var(--header-h);padding
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-N7J9SVSTRG');</script>
 <script>(function(){function s(n,p){try{gtag('event',n,p)}catch(e){}}document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="tel:"]');if(a)s('phone_click',{phone_number:a.getAttribute('href').slice(4),link_text:(a.textContent||'').trim().slice(0,60)})},true);document.addEventListener('submit',function(e){var f=e.target;if(!f||f.getAttribute('role')==='search'||/search/i.test(f.id+' '+f.className+' '+(f.action||'')))return;var id=f.id||f.getAttribute('name')||f.className||'form';if(/estimat|calc/i.test(id+' '+(f.action||'')))s('estimator_use',{form_id:id});s('generate_lead',{form_id:id})},true);window.etAB=function(n,v){var k='etab_'+n,x;try{x=localStorage.getItem(k)}catch(e){}if(!x||v.indexOf(x)<0){x=v[Math.floor(Math.random()*v.length)];try{localStorage.setItem(k,x)}catch(e){}}s('ab_view',{experiment:n,variant:x});try{gtag('set','user_properties',{['ab_'+n]:x})}catch(e){}document.documentElement.setAttribute('data-ab-'+n,x);return x}})();</script>
 <script src="/lead-send.js" defer></script>
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
+<link rel="manifest" href="/site.webmanifest">
+<script src="/install.js" defer></script>
 </head>
 <body>
 
@@ -1242,7 +1246,7 @@ header:has(.brand-logo){height:auto!important;min-height:var(--header-h);padding
     <p class="section-intro" style="margin:0 auto 36px" data-en="Tell us about your business. We'll get back to you fast. No spam, no nonsense — just a quick conversation about getting you in front of more customers." data-es="Cuéntanos sobre tu negocio. Te respondemos rápido. Sin spam, sin rodeos — solo una conversación rápida sobre cómo ponerte frente a más clientes.">Tell us about your business. We'll get back to you fast. No spam, no nonsense — just a quick conversation about getting you in front of more customers.</p>
     <div class="inquiry-form fade-up">
       <form id="inquiryForm" method="POST" data-a="aW5mbw==" data-b="ZXlldG9hZC5jb20=" data-check="validateForm">
-        <!-- HONEYPOT -->
+        
         <div style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden" aria-hidden="true">
           <input type="text" name="_honey" tabindex="-1" autocomplete="off"/>
         </div>
@@ -1352,6 +1356,7 @@ header:has(.brand-logo){height:auto!important;min-height:var(--header-h);padding
       <a href="https://seodominicanrepublic.com" target="_blank" rel="nofollow noopener" data-en="Dominican Republic Advertising" data-es="Publicidad República Dominicana">Dominican Republic Advertising</a>
     </div>
   </div>
+<div class="site-util" style="padding:14px 16px;text-align:center;font-size:14px;line-height:1.6"><a style="color:inherit;text-decoration:underline;display:inline-block;padding:8px 6px" href="/privacy/">Privacy</a> &middot; <a style="color:inherit;text-decoration:underline;display:inline-block;padding:8px 6px" href="/accessibility/">Accessibility</a></div>
 </footer>
 
 <!-- PRINT-ONLY BUCKET LIST -->
@@ -1872,7 +1877,7 @@ document.addEventListener('DOMContentLoaded', () => {
 </script>
 
 <script>
-/* Lead form + email plumbing: address assembled at runtime, posts to FormSubmit via AJAX */
+/* Lead form + email plumbing: address assembled at runtime, posts to our lead server */
 (function(){
   var T0 = Date.now();
   function addr(el){ return atob(el.getAttribute('data-a')) + String.fromCharCode(64) + atob(el.getAttribute('data-b')); }
@@ -1898,7 +1903,7 @@ document.addEventListener('DOMContentLoaded', () => {
       var btn = form.querySelector('[type="submit"]');
       if (btn) btn.disabled = true;
       st.textContent = 'Sending...';
-      fetch('https://formsubmit.co/ajax/' + addr(form), { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form) })
+      fetch('https://clients.eyetoad.com/lead/send.php', { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form) })
         .then(function(r){ if (!r.ok) throw new Error('http'); return r.json(); })
         .then(function(d){
           if (d && String(d.success) === 'false') throw new Error('fs');

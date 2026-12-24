@@ -17,20 +17,28 @@ body{font-family:'Nunito',sans-serif;background:#f8fbff;color:#1a2b3c;min-height
 .sitemap-header p{color:rgba(255,255,255,.75);font-size:14px}
 .sitemap-body{max-width:900px;margin:48px auto;padding:0 24px}
 .sitemap-section{background:#fff;border-radius:14px;box-shadow:0 4px 20px rgba(0,95,115,.1);padding:28px 32px;margin-bottom:24px;border-left:4px solid #00b4d8}
-.sitemap-section h2{font-family:'Syne',sans-serif;font-size:14px;font-weight:800;text-transform:uppercase;letter-spacing:1.5px;color:#00b4d8;margin-bottom:16px}
+.sitemap-section h2{font-family:'Syne',sans-serif;font-size:14px;font-weight:800;text-transform:uppercase;letter-spacing:1.5px;color:#007790;margin-bottom:16px}
 .sitemap-links{list-style:none;display:flex;flex-direction:column;gap:10px}
 .sitemap-links li a{display:flex;align-items:center;gap:10px;text-decoration:none;color:#005f73;font-weight:600;font-size:14px;padding:10px 14px;border-radius:8px;background:#f0f9ff;transition:all .2s}
 .sitemap-links li a:hover{background:#005f73;color:#fff}
-.sitemap-links li a span.url{font-size:12px;color:rgba(0,95,115,.55);font-weight:400;margin-left:auto}
+.sitemap-links li a span.url{font-size:12px;color:rgba(0,95,115,.85);font-weight:400;margin-left:auto}
 .sitemap-links li a:hover span.url{color:rgba(255,255,255,.6)}
-.sitemap-footer{text-align:center;padding:24px;font-size:12px;color:#99a8b8}
-.sitemap-footer a{color:#00b4d8;text-decoration:none;font-weight:600}
+.sitemap-footer{text-align:center;padding:24px;font-size:12px;color:#5b6b7b}
+.sitemap-footer a{color:#007790;text-decoration:underline;font-weight:600}
 </style>
 <!-- GA4 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-N7J9SVSTRG"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-N7J9SVSTRG');</script>
 <script>(function(){function s(n,p){try{gtag('event',n,p)}catch(e){}}document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="tel:"]');if(a)s('phone_click',{phone_number:a.getAttribute('href').slice(4),link_text:(a.textContent||'').trim().slice(0,60)})},true);document.addEventListener('submit',function(e){var f=e.target;if(!f||f.getAttribute('role')==='search'||/search/i.test(f.id+' '+f.className+' '+(f.action||'')))return;var id=f.id||f.getAttribute('name')||f.className||'form';if(/estimat|calc/i.test(id+' '+(f.action||'')))s('estimator_use',{form_id:id});s('generate_lead',{form_id:id})},true);window.etAB=function(n,v){var k='etab_'+n,x;try{x=localStorage.getItem(k)}catch(e){}if(!x||v.indexOf(x)<0){x=v[Math.floor(Math.random()*v.length)];try{localStorage.setItem(k,x)}catch(e){}}s('ab_view',{experiment:n,variant:x});try{gtag('set','user_properties',{['ab_'+n]:x})}catch(e){}document.documentElement.setAttribute('data-ab-'+n,x);return x}})();</script>
 <script src="/lead-send.js" defer></script>
+<meta property="og:url" content="https://cabareterestaurants.com/sitemap/">
+<meta property="og:image" content="https://cabareterestaurants.com/images/share-1200.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script src="/install.js" defer></script>
 </head>
 <body>
 <div class="sitemap-header">
@@ -71,5 +79,6 @@ body{font-family:'Nunito',sans-serif;background:#f8fbff;color:#1a2b3c;min-height
 <a href="https://eyetoad.com/" style="display:inline-flex;align-items:center;gap:8px;color:#333;text-decoration:none;font-weight:600"><span class="zw-beat" aria-hidden="true" style="display:inline-block;color:#e11d2e;font-size:18px">&#10084;</span><span>Need a website?</span></a>
 <style>.zw-beat{animation:zwbeat 1.2s ease-in-out infinite}@keyframes zwbeat{0%,100%{transform:scale(1)}15%{transform:scale(1.25)}30%{transform:scale(1)}45%{transform:scale(1.18)}}@media (prefers-reduced-motion:reduce){.zw-beat{animation:none}}</style>
 </div>
+<div class="site-util" style="padding:14px 16px;text-align:center;font-size:14px;line-height:1.6"><a style="color:inherit;text-decoration:underline;display:inline-block;padding:8px 6px" href="/privacy/">Privacy</a> &middot; <a style="color:inherit;text-decoration:underline;display:inline-block;padding:8px 6px" href="/accessibility/">Accessibility</a></div>
 </body>
 </html>
